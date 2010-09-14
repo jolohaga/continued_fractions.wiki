@@ -1,1 +1,47 @@
-Welcome to the continued_fractions wiki!
+h1. ContinuedFractions
+
+"http://rubygems.org/gems/continued_fractions":http://rubygems.org/gems/continued_fractions
+
+h3. Description:
+
+Generates quotients and convergents for a given number.
+
+h3. Features/Problems:
+
+Requires Ruby 1.9+
+Depends on Ruby 1.9's Rational class
+
+h3. Synopsis:
+
+bc.. require 'continued_fractions'
+include ContinuedFractions
+
+frac = Rational(3,2)
+real = Math.log2(frac.to_f)
+cf = ContinuedFraction.new(real,10)
+cf.convergents
+> [[0,1], [1,1], [1,2], [3,5], [7,12], [24,41], [31,53], [179,306], [389,665], [9126,15601]]
+cf.convergent(4)
+> [7,12]
+
+h3. Requirements:
+
+Ruby 1.9+
+Install:
+
+bc. sudo gem install continued_fractions
+
+h3. Developers:
+
+Ruby 1.9+ required
+Echoe required to run rake tasks.
+
+h3. License:
+
+Copyright (c) 2010 Jose Hales-Garcia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
